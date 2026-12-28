@@ -1,0 +1,3 @@
+// Saleh and Mousa: where each piece sits in cast/bros.webp (r = x,y,w,h  p = shoulder pivot).
+// In every cast image: red = lit from the left, green = lit from the right, blue = soft front light, alpha = cover.
+window.CAST={"size": [904, 584], "parts": {"salih-body": {"r": [2, 2, 317, 544], "p": [107.9, 218]}, "mousa-body": {"r": [322, 2, 296, 575], "p": [493.1, 249]}, "salih-near": {"r": [622, 2, 132, 199], "p": [689, 55]}, "salih-far": {"r": [762, 2, 140, 191], "p": [833, 54]}, "mousa-near": {"r": [622, 204, 133, 199], "p": [688, 257]}, "mousa-far": {"r": [762, 204, 127, 191], "p": [825, 256]}}, "ppu": 90.67776580067003, "turn": {"salih": [63, 40, 967, 656], "mousa": [201, 73, 609, 656]}};
